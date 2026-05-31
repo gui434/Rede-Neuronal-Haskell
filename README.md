@@ -8,7 +8,6 @@ Projeto em Haskell para construir, treinar e testar uma rede neuronal simples.
 - `src/Fase2.hs`: tipos `Layer` e `Network`, construcao da rede, `forwardPass`, calculo de erro e `backPropagation`.
 - `src/Tests.hs`: propriedades QuickCheck usadas pelo modo de teste.
 - `src/Projecto.hs`: programa principal com modos de treino, previsao e teste.
-- `src/ex.hs`: exemplos auxiliares de utilizacao em Haskell.
 - `bin/Projecto`: executavel compilado.
 - `bin/example_Network.txt`: exemplo de rede treinada.
 
